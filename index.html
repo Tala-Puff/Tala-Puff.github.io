@@ -6,183 +6,346 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Tala-Puff: ideas, projects, and a little bit of magic.">
 <title>Tala-Puff ✦</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Pacifico&display=swap" rel="stylesheet">
 
 <style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 html { scroll-behavior: smooth; }
 
 body {
   font-family: 'Patrick Hand', cursive;
-  background: #fff8fc;
-  color: #563879;
+  color: #59416f;
+  background: #fff9fc;
 }
 
 header {
-  min-height: 78px;
-  padding: 12px 7%;
-  background: #fffafd;
-  border-bottom: 3px solid #e5c5f2;
+  padding: 18px 8%;
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
+  align-items: center;
+  background: #fffafd;
+  border-bottom: 2px solid #ead8f1;
 }
 
 .logo {
   font-family: 'Pacifico', cursive;
-  font-size: 30px;
-  color: #7546a0;
+  font-size: 28px;
+  color: #8055a3;
 }
 
-nav { display: flex; gap: 25px; flex-wrap: wrap; }
+nav {
+  display: flex;
+  gap: 28px;
+}
 
 nav a {
-  color: #68458d;
   text-decoration: none;
+  color: #76578d;
   font-size: 20px;
 }
 
-nav a:hover { color: #c17acb; }
+nav a:hover { color: #c184ce; }
 
 .hero {
-  min-height: 420px;
-  padding: 65px 20px;
-  text-align: center;
-  background:
-    radial-gradient(circle at 10% 20%, #f4d9fa 0 2px, transparent 3px),
-    radial-gradient(circle at 90% 30%, #e7c6f6 0 3px, transparent 4px),
-    linear-gradient(135deg, #f7e7ff, #fff0f6, #eee2ff);
-  position: relative;
+  min-height: 490px;
+  padding: 75px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 35px;
+  background: linear-gradient(135deg, #f2e3ff, #fff0f6 65%, #eee4ff);
   overflow: hidden;
 }
 
-.hero::before {
-  content: "✿  ✧  ♡  ✦  ✧  ✿";
-  display: block;
-  color: #bd8bd8;
-  font-size: 25px;
-  letter-spacing: 20px;
-  margin-bottom: 25px;
+.hero-content {
+  text-align: left;
+  max-width: 540px;
 }
 
 .hero h1 {
   font-family: 'Pacifico', cursive;
-  font-size: clamp(48px, 9vw, 90px);
-  color: #70439b;
-  margin-bottom: 10px;
+  font-size: clamp(48px, 7vw, 76px);
+  color: #8053a5;
+  line-height: 1.3;
 }
 
 .hero p {
   font-size: 25px;
-  color: #805b9e;
-  margin-bottom: 30px;
+  color: #89699d;
+  margin: 15px 0 30px;
 }
 
 .button {
   display: inline-block;
-  padding: 13px 28px;
-  border-radius: 35px;
-  background: linear-gradient(120deg, #a76bca, #c17cc9);
+  padding: 13px 27px;
+  background: #a77ac5;
   color: white;
-  font-size: 21px;
   text-decoration: none;
-  box-shadow: 0 5px 0 #e1c0e9;
+  border-radius: 30px;
+  font-size: 20px;
+  box-shadow: 0 5px 0 #dfc5e9;
   transition: .2s;
 }
 
 .button:hover {
   transform: translateY(-4px);
-  box-shadow: 0 9px 0 #e1c0e9;
+  box-shadow: 0 9px 0 #dfc5e9;
 }
 
-.decorations {
-  font-size: 65px;
+/* Illustrated bedroom corner */
+
+.room-art {
+  position: relative;
+  width: 330px;
+  height: 285px;
+  flex-shrink: 0;
+  border: 3px solid #d5b4e6;
+  border-radius: 48% 48% 20px 20px;
+  background: linear-gradient(#e7d9ff 0 65%, #d6b6e8 65%);
+  box-shadow: 8px 10px 0 #e6d0ef;
+}
+
+.window {
   position: absolute;
-  opacity: .8;
+  top: 35px;
+  left: 80px;
+  width: 165px;
+  height: 130px;
+  background: #fff4fa;
+  border: 8px solid #c49bdc;
+  border-radius: 80px 80px 8px 8px;
+  overflow: hidden;
 }
 
-.left { left: 5%; bottom: 15px; }
-.right { right: 5%; bottom: 15px; }
+.window:before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 5px;
+  background: #c49bdc;
+  left: 50%;
+}
+
+.window:after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: #c49bdc;
+  top: 55%;
+}
+
+.moon {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  background: #f7d88d;
+  border-radius: 50%;
+  top: 15px;
+  right: 20px;
+  box-shadow: 0 0 20px #f7d88d;
+}
+
+.star {
+  position: absolute;
+  color: #fff;
+  font-size: 25px;
+}
+
+.star.one { top: 22px; left: 28px; }
+.star.two { top: 85px; right: 28px; }
+.star.three { bottom: 25px; left: 45px; }
+
+.desk {
+  position: absolute;
+  bottom: 0;
+  left: 35px;
+  width: 260px;
+  height: 68px;
+  background: #c18fbc;
+  border-radius: 12px 12px 0 0;
+}
+
+.book {
+  position: absolute;
+  bottom: 69px;
+  left: 70px;
+  width: 75px;
+  height: 18px;
+  border-radius: 4px;
+  background: #f5d1e4;
+  border-bottom: 4px solid #d69cbd;
+  transform: rotate(-5deg);
+}
+
+.book.two {
+  left: 85px;
+  bottom: 87px;
+  background: #d8c1f3;
+  border-color: #b18ad3;
+  transform: rotate(5deg);
+}
+
+.lamp {
+  position: absolute;
+  bottom: 68px;
+  right: 65px;
+  width: 45px;
+  height: 55px;
+}
+
+.lamp:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 2px;
+  border-left: 22px solid transparent;
+  border-right: 22px solid transparent;
+  border-bottom: 32px solid #f5d5a4;
+}
+
+.lamp:after {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 25px;
+  background: #a67cae;
+  bottom: 0;
+  left: 20px;
+}
 
 section {
-  padding: 45px 8% 65px;
+  padding: 75px 8%;
   text-align: center;
 }
 
 section h2 {
   font-family: 'Pacifico', cursive;
   font-size: 38px;
-  color: #75469b;
-  margin-bottom: 30px;
+  color: #8055a3;
+  margin-bottom: 35px;
 }
 
 .projects {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 25px;
-  max-width: 1000px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 28px;
+  max-width: 950px;
   margin: auto;
 }
 
 .project {
-  background: #fffdfd;
-  border: 2px solid #efd9f2;
-  border-radius: 28px;
-  padding: 30px 25px;
-  box-shadow: 0 6px 0 #ead3ef;
+  padding: 35px 25px;
+  background: #fff;
+  border: 2px solid #ead6f2;
+  border-radius: 25px;
+  box-shadow: 0 7px 0 #ead6f2;
   transition: .25s;
 }
 
-.project:hover { transform: translateY(-6px) rotate(-1deg); }
+.project:hover {
+  transform: translateY(-7px) rotate(-1deg);
+}
 
-.project .icon {
-  font-size: 65px;
-  margin-bottom: 12px;
+.project-art {
+  height: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.book-stack {
+  width: 75px;
+  height: 18px;
+  background: #d8b9f0;
+  border-radius: 5px;
+  box-shadow: 0 20px 0 #f4cadd, 0 40px 0 #c6a9e7;
+  transform: rotate(-7deg);
+}
+
+.game-symbol {
+  width: 75px;
+  height: 58px;
+  border: 5px solid #b58bd1;
+  border-radius: 18px;
+  position: relative;
+  background: #f3e5ff;
+}
+
+.game-symbol:before {
+  content: "+";
+  position: absolute;
+  left: 12px;
+  top: 4px;
+  font-size: 30px;
+  color: #9369b5;
+}
+
+.game-symbol:after {
+  content: "•";
+  position: absolute;
+  right: 13px;
+  top: 3px;
+  font-size: 30px;
+  color: #d18bb9;
 }
 
 .project h3 {
-  font-size: 30px;
-  color: #70439b;
-  margin-bottom: 8px;
+  font-size: 29px;
+  color: #8055a3;
+  margin-bottom: 10px;
 }
 
 .project p {
   font-size: 20px;
-  color: #86649d;
-  margin-bottom: 22px;
+  color: #896c9e;
+  margin-bottom: 23px;
 }
 
 .about {
-  background: #f8edff;
-  border-top: 2px dashed #d9b7e9;
+  background: #f6edfc;
+  border-top: 2px dashed #d9bce9;
+}
+
+.about h2 {
+  margin-bottom: 20px;
 }
 
 .about p {
-  font-size: 22px;
-  max-width: 600px;
+  max-width: 700px;
   margin: auto;
-  line-height: 1.7;
+  font-size: 23px;
+  line-height: 1.8;
+  color: #765b8b;
 }
 
 footer {
-  background: #c99be0;
+  padding: 30px 8%;
+  background: #c69bdc;
   color: white;
-  padding: 25px 7%;
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 15px;
   font-size: 19px;
 }
 
-@media (max-width: 600px) {
-  header { justify-content: center; }
-  nav { justify-content: center; gap: 15px; }
-  .hero { padding: 65px 15px; }
-  .decorations { font-size: 35px; }
+@media (max-width: 700px) {
+  header { flex-direction: column; }
+  nav { gap: 18px; }
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-content { text-align: center; }
+  .room-art { transform: scale(.85); }
   footer { justify-content: center; text-align: center; }
 }
 </style>
@@ -193,52 +356,69 @@ footer {
 <header>
   <div class="logo">Tala-Puff ✦</div>
   <nav>
-    <a href="#home">⌂ Home</a>
-    <a href="#projects">★ Projects</a>
-    <a href="#about">♡ About</a>
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
   </nav>
 </header>
 
 <main>
   <div class="hero" id="home">
-    <span class="decorations left">☁️ 🐈</span>
-    <span class="decorations right">🎧 🧋</span>
-    <h1>Tala-Puff</h1>
-    <p>Ideas. Projects. A little bit of magic ✦</p>
-    <a href="#projects" class="button">Explore my projects →</a>
+    <div class="hero-content">
+      <h1>Tala-Puff</h1>
+      <p>Ideas. Projects. A little bit of magic ✦</p>
+      <a href="#projects" class="button">Explore my projects →</a>
+    </div>
+
+    <div class="room-art">
+      <div class="window">
+        <div class="moon"></div>
+      </div>
+      <span class="star one">✦</span>
+      <span class="star two">✧</span>
+      <span class="star three">✦</span>
+      <div class="book"></div>
+      <div class="book two"></div>
+      <div class="lamp"></div>
+      <div class="desk"></div>
+    </div>
   </div>
 
   <section id="projects">
     <h2>My Projects</h2>
     <div class="projects">
-
       <div class="project">
-        <div class="icon">📖</div>
+        <div class="project-art"><div class="book-stack"></div></div>
         <h3>StudyQuest</h3>
         <p>Turn homework into an adventure.</p>
         <a class="button" href="https://tala-puff.github.io/StudyQuest/">Visit Website →</a>
       </div>
 
       <div class="project">
-        <div class="icon">🎮</div>
+        <div class="project-art"><div class="game-symbol"></div></div>
         <h3>OVERDRIVE</h3>
         <p>Run, dodge, and repeat.</p>
         <a class="button" href="https://tala-puff.github.io/OVERDRIVE/">Play Game →</a>
       </div>
-
     </div>
   </section>
 
   <section class="about" id="about">
-    <h2>A Little About Me ♡</h2>
-    <p>Welcome to my little corner of the internet! This is where I bring ideas to life, build projects, and share what I create.</p>
+    <h2>♡♡ A Little About Me</h2>
+    <p>
+      I'm Tala, a 7th grader whose journey began in a little IT lab at school.
+      It started when a teacher asked me to "only" build StudyQuest.
+      Since then, I've kept learning, improving, publishing, coding, and verifying
+      websites all by myself. And this is only the beginning!
+    </p>
   </section>
 </main>
 
 <footer>
-  <span>✦ © 2026 Tala-Puff. All rights reserved.</span>
+  <span>© 2026 Tala-Puff. All rights reserved.</span>
   <span>Thanks for visiting! ♡</span>
 </footer>
 
 </body>
 </html>
+
