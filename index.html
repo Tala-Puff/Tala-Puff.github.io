@@ -2,157 +2,243 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The official website of Tala-Puff. Explore projects, experiments, and creations.">
-  <title>Tala-Puff | Official Website</title>
-  <link rel="icon" type="image/png" href="favicon.png">
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tala-Puff: ideas, projects, and a little bit of magic.">
+<title>Tala-Puff ✦</title>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Pacifico&display=swap" rel="stylesheet">
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #faf7ff;
-      color: #30243d;
-    }
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
-    header {
-      padding: 24px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: white;
-    }
+html { scroll-behavior: smooth; }
 
-    .logo {
-      font-size: 25px;
-      font-weight: bold;
-      color: #9866c9;
-    }
+body {
+  font-family: 'Patrick Hand', cursive;
+  background: #fff8fc;
+  color: #563879;
+}
 
-    nav a {
-      color: #554565;
-      text-decoration: none;
-      margin-left: 22px;
-      font-weight: bold;
-    }
+header {
+  min-height: 78px;
+  padding: 12px 7%;
+  background: #fffafd;
+  border-bottom: 3px solid #e5c5f2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 
-    .hero {
-      text-align: center;
-      padding: 110px 20px;
-      background: linear-gradient(135deg, #f1e4ff, #fff0f7);
-    }
+.logo {
+  font-family: 'Pacifico', cursive;
+  font-size: 30px;
+  color: #7546a0;
+}
 
-    .hero h1 {
-      font-size: clamp(38px, 7vw, 64px);
-      margin-bottom: 18px;
-    }
+nav { display: flex; gap: 25px; flex-wrap: wrap; }
 
-    .hero p {
-      font-size: 18px;
-      color: #766582;
-      margin-bottom: 30px;
-    }
+nav a {
+  color: #68458d;
+  text-decoration: none;
+  font-size: 20px;
+}
 
-    .button {
-      display: inline-block;
-      padding: 13px 25px;
-      border-radius: 30px;
-      background: #a978d6;
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-    }
+nav a:hover { color: #c17acb; }
 
-    section {
-      padding: 75px 8%;
-      text-align: center;
-    }
+.hero {
+  min-height: 420px;
+  padding: 65px 20px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 10% 20%, #f4d9fa 0 2px, transparent 3px),
+    radial-gradient(circle at 90% 30%, #e7c6f6 0 3px, transparent 4px),
+    linear-gradient(135deg, #f7e7ff, #fff0f6, #eee2ff);
+  position: relative;
+  overflow: hidden;
+}
 
-    section h2 {
-      font-size: 32px;
-      margin-bottom: 30px;
-    }
+.hero::before {
+  content: "✿  ✧  ♡  ✦  ✧  ✿";
+  display: block;
+  color: #bd8bd8;
+  font-size: 25px;
+  letter-spacing: 20px;
+  margin-bottom: 25px;
+}
 
-    .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 22px;
-    }
+.hero h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: clamp(48px, 9vw, 90px);
+  color: #70439b;
+  margin-bottom: 10px;
+}
 
-    .project {
-      background: white;
-      padding: 30px;
-      border-radius: 20px;
-      box-shadow: 0 5px 20px #30243d10;
-    }
+.hero p {
+  font-size: 25px;
+  color: #805b9e;
+  margin-bottom: 30px;
+}
 
-    .project h3 {
-      color: #9866c9;
-      margin-bottom: 12px;
-    }
+.button {
+  display: inline-block;
+  padding: 13px 28px;
+  border-radius: 35px;
+  background: linear-gradient(120deg, #a76bca, #c17cc9);
+  color: white;
+  font-size: 21px;
+  text-decoration: none;
+  box-shadow: 0 5px 0 #e1c0e9;
+  transition: .2s;
+}
 
-    .project p {
-      color: #766582;
-      line-height: 1.6;
-      margin-bottom: 20px;
-    }
+.button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 0 #e1c0e9;
+}
 
-    footer {
-      padding: 25px;
-      text-align: center;
-      background: white;
-      color: #766582;
-    }
-  </style>
+.decorations {
+  font-size: 65px;
+  position: absolute;
+  opacity: .8;
+}
+
+.left { left: 5%; bottom: 15px; }
+.right { right: 5%; bottom: 15px; }
+
+section {
+  padding: 45px 8% 65px;
+  text-align: center;
+}
+
+section h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 38px;
+  color: #75469b;
+  margin-bottom: 30px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.project {
+  background: #fffdfd;
+  border: 2px solid #efd9f2;
+  border-radius: 28px;
+  padding: 30px 25px;
+  box-shadow: 0 6px 0 #ead3ef;
+  transition: .25s;
+}
+
+.project:hover { transform: translateY(-6px) rotate(-1deg); }
+
+.project .icon {
+  font-size: 65px;
+  margin-bottom: 12px;
+}
+
+.project h3 {
+  font-size: 30px;
+  color: #70439b;
+  margin-bottom: 8px;
+}
+
+.project p {
+  font-size: 20px;
+  color: #86649d;
+  margin-bottom: 22px;
+}
+
+.about {
+  background: #f8edff;
+  border-top: 2px dashed #d9b7e9;
+}
+
+.about p {
+  font-size: 22px;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+footer {
+  background: #c99be0;
+  color: white;
+  padding: 25px 7%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 19px;
+}
+
+@media (max-width: 600px) {
+  header { justify-content: center; }
+  nav { justify-content: center; gap: 15px; }
+  .hero { padding: 65px 15px; }
+  .decorations { font-size: 35px; }
+  footer { justify-content: center; text-align: center; }
+}
+</style>
 </head>
 
 <body>
-  <header>
-    <div class="logo">Tala-Puff ✦</div>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-    </nav>
-  </header>
 
-  <main>
-    <div class="hero" id="home">
-      <h1>Welcome to my world.</h1>
-      <p>Ideas, creativity, and projects made by me.</p>
-      <a href="#projects" class="button">Explore my projects</a>
-    </div>
+<header>
+  <div class="logo">Tala-Puff ✦</div>
+  <nav>
+    <a href="#home">⌂ Home</a>
+    <a href="#projects">★ Projects</a>
+    <a href="#about">♡ About</a>
+  </nav>
+</header>
 
-    <section id="projects">
-      <h2>My Projects</h2>
-      <div class="projects">
-        <div class="project">
-          <h3>StudyQuest</h3>
-          <p>Turn homework into an adventure. A gamified study experience.</p>
-          <a class="button" href="https://tala-puff.github.io/StudyQuest/">Visit Website</a>
-        </div>
+<main>
+  <div class="hero" id="home">
+    <span class="decorations left">☁️ 🐈</span>
+    <span class="decorations right">🎧 🧋</span>
+    <h1>Tala-Puff</h1>
+    <p>Ideas. Projects. A little bit of magic ✦</p>
+    <a href="#projects" class="button">Explore my projects →</a>
+  </div>
 
-        <div class="project">
-          <h3>OVERDRIVE</h3>
-          <p>An endless runner game. Run, dodge, and repeat.</p>
-          <a class="button" href="https://tala-puff.github.io/OVERDRIVE/">Play Game</a>
-        </div>
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+
+      <div class="project">
+        <div class="icon">📖</div>
+        <h3>StudyQuest</h3>
+        <p>Turn homework into an adventure.</p>
+        <a class="button" href="https://tala-puff.github.io/StudyQuest/">Visit Website →</a>
       </div>
-    </section>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>This is my personal corner of the internet, where I share the things I create.</p>
-    </section>
-  </main>
+      <div class="project">
+        <div class="icon">🎮</div>
+        <h3>OVERDRIVE</h3>
+        <p>Run, dodge, and repeat.</p>
+        <a class="button" href="https://tala-puff.github.io/OVERDRIVE/">Play Game →</a>
+      </div>
 
-  <footer>
-    © 2026 Tala-Puff. All rights reserved.
-  </footer>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>A Little About Me ♡</h2>
+    <p>Welcome to my little corner of the internet! This is where I bring ideas to life, build projects, and share what I create.</p>
+  </section>
+</main>
+
+<footer>
+  <span>✦ © 2026 Tala-Puff. All rights reserved.</span>
+  <span>Thanks for visiting! ♡</span>
+</footer>
+
 </body>
 </html>
